@@ -1,6 +1,7 @@
 # ASI / GSI — Global Innovation Protocols
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![ASI DOI](https://shields.io)](https://doi.org)
+
 
 
 **ASI (AI Semantic Infrastructure)** is a semantic middleware architecture for ideas: it collects them, turns them into structured semantic objects, evaluates them, and routes the strongest ones to organizations able to implement them.
