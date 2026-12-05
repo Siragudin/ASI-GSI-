@@ -1,9 +1,9 @@
 # ASI / GSI — Global Innovation Protocols
 
 [![ASI DOI](https://shields.io)](https://doi.org)
-[![License: CC BY-SA 4.0](https://shields.io)](https://creativecommons.org)
-[![Year: 2026](https://img.shields.io/badge/Year-2026-blue.svg)]()
-[![Status: Conceptual](https://img.shields.io/badge/Status-Conceptual%20Design-orange.svg)]()
+[![License: CC BY SA 4.0](https://shields.io)](https://creativecommons.org)
+[![Year: 2026](https://shields.io)]()
+[![Status: Conceptual](https://shields.io)]()
 
 
 
